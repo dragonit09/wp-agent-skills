@@ -1,0 +1,41 @@
+=== {{PLUGIN_NAME}} ===
+Contributors: {{WPORG_USERNAME}}
+Donate link: {{DONATE_LINK_OR_REMOVE}}
+Tags: {{TAG_ONE}}, {{TAG_TWO}}
+Stable tag: {{VERSION}}
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+{{SHORT_DESCRIPTION_UNDER_150_CHARS}}
+
+== Description ==
+
+{{DESCRIBE_THE_PLUGIN_BEHAVIOR_AND_PRIMARY_USE_CASE}}
+
+== Installation ==
+
+1. Upload the plugin files to the `/wp-content/plugins/{{PLUGIN_SLUG}}` directory, or install the plugin through the WordPress plugins screen.
+2. Activate the plugin through the `Plugins` screen in WordPress.
+3. {{ADD_FIRST_RUN_OR_CONFIGURATION_STEP_IF_NEEDED}}
+
+== Frequently Asked Questions ==
+
+= Does this plugin require extra setup? =
+
+{{ANSWER}}
+
+== Screenshots ==
+
+1. {{SCREENSHOT_DESCRIPTION}}
+
+== Changelog ==
+
+= {{VERSION}} =
+
+* Initial release.
+
+== Upgrade Notice ==
+
+= {{VERSION}} =
+
+{{UPGRADE_NOTE_OR_REMOVE_SECTION}}

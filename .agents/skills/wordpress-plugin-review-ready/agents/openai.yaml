@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Plugin Review Ready"
+  short_description: "Review-ready WordPress plugin builder"
+  default_prompt: "Use $wordpress-plugin-review-ready to scaffold or review a WordPress plugin for naming compliance, readme.txt quality, and Plugin Check readiness."
