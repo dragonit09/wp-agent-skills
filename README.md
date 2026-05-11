@@ -1,5 +1,8 @@
 # WP Agent Skills
 
+[![skills.sh](https://skills.sh/b/dragonit09/wp-agent-skills)](https://skills.sh/dragonit09/wp-agent-skills)
+
+
 A collection of portable skills and instructions for AI coding agents to improve WordPress development workflows.
 
 ## Contents
